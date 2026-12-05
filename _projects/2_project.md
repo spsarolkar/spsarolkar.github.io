@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Indian Sign Language Translation
-description: Indian Sign Language recognition with Apple Vision keypoints, MLX training and a Hugging Face Transformer demo, building on the original IISc capstone.
+description: Compare BiLSTM, offline Transformer and streaming Transformer predictions on Indian Sign Language clips from the corrected INCLUDE split.
 img: assets/projects/ISL/ISL-Thumbnail.png
 importance: 3
 category: work
@@ -18,19 +18,48 @@ giscus_comments: true
 
 SignLanguageTranslate explores recognition of Indian Sign Language (ISL), from an IISc capstone using OpenPose and an LSTM to an iPad application that extracts Apple Vision keypoints and trains Transformer classifiers on device with MLX Swift.
 
-The current hosted demo compares rolling and causal Transformers on isolated signs from INCLUDE. It pairs public sample videos with the corresponding saved keypoints, so visitors can inspect predictions and run the uploaded checkpoints without installing the iPad app.
+<section id="corrected-models" aria-labelledby="corrected-title">
+  <h2 id="corrected-title">Three models on 387 held-out sign clips</h2>
+  <p>Which model recognizes a sign best once a clip ends, and how soon can it make a trustworthy prediction? I trained three fresh classifiers on the same corrected INCLUDE split. The offline Transformer led on complete clips; the streaming model often committed too early.</p>
+  <p><a class="btn btn-primary" href="{{ '/include-three-models/index.html' | relative_url }}">Compare the three models</a></p>
+  <p>Play one of three held-out clips to see the reference sign, each model’s saved predictions and the streaming decision timeline. The reference labels are Pen, School and you. All three clips were selected before evaluation.</p>
+  <div class="table-responsive">
+    <table class="table table-sm">
+      <caption>Isolated Indian Sign Language recognition on the corrected clip-level test set</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Top-1</th><th scope="col">Top-5</th><th scope="col">Macro-F1</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">BiLSTM</th><td>330/387 (85.27%)</td><td>96.64%</td><td>0.840</td></tr>
+        <tr><th scope="row">Offline Transformer</th><td>356/387 (91.99%)</td><td>98.45%</td><td>0.910</td></tr>
+        <tr><th scope="row">Streaming Transformer</th><td>346/387 (89.41%)</td><td>98.71%</td><td>0.884</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The streaming model checked every 250 ms and committed after three consecutive matching predictions. Its <strong>first commitment was correct on 203 clips and wrong on 179</strong>. It made no commitment on five. The median first decision came 1.25 seconds into the recording. These measurements come from saved keypoints; live iPad latency remains unmeasured.</p>
+  <figure>
+    <picture>
+      <source media="(max-width: 575px)" srcset="{{ '/assets/projects/ISL/three-models/demo-phone.png' | relative_url }}">
+      <img class="img-fluid rounded" src="{{ '/assets/projects/ISL/three-models/demo-desktop.png' | relative_url }}" alt="Saved-clip comparison with video playback, predictions from three models and a streaming decision timeline" loading="lazy">
+    </picture>
+    <figcaption>Model outputs from the tested comparison. The <a href="{{ '/include-three-models/index.html' | relative_url }}#credits">demo credits</a> identify the source clips and their terms.</figcaption>
+  </figure>
+  <p>The split contains 3,384 training, 486 validation and 387 test clips across 262 signs. Each model trained once on the Mac and used the checkpoint with the lowest validation loss. Each sign has one or two test clips. Signer independence is unverified.</p>
+  <figure>
+    <img class="img-fluid rounded" src="{{ '/assets/projects/ISL/three-models/learning-curves.png' | relative_url }}" alt="Measured training and validation curves for the BiLSTM, offline Transformer and streaming Transformer" loading="lazy">
+    <figcaption>Learning curves for the three runs. Validation selected epochs 117, 60 and 62 respectively.</figcaption>
+  </figure>
+</section>
 
 <section id="demo" aria-labelledby="current-demo-title">
-  <h2 id="current-demo-title">Try SignLanguageTranslate</h2>
-  <p>Select a sign and clip in the demo below. The timeline starts with clearly labeled archived predictions; use the per-clip inference button to compute a fresh prediction on Hugging Face.</p>
-  {% include sign_language_demo.liquid %}
+  <h2 id="current-demo-title">Earlier Hugging Face demo</h2>
+  <p>The earlier Space compares rolling and causal Transformer checkpoints on a historical validation panel of 720 clips. Its videos, scores and checkpoints predate the corrected benchmark above.</p>
+  {% include sign_language_demo.liquid collapsible=true %}
 </section>
 
 <section id="model-and-data" aria-labelledby="model-data-title">
   {% assign aligned_release = site.data.sign_language_dataset.datasets | first %}
-  <h2 id="model-data-title">The model and data behind the demo</h2>
+  <h2 id="model-data-title">The earlier Space and its data</h2>
   <p>The Space is configured for the latest uploaded inference artifacts in my <strong>isl-transformer-mlx</strong> repository: the rolling Transformer at epoch 31 and the causal Transformer at epoch 102. Both use the same saved Apple Vision validation inputs. The Space reports final accuracy and wrong early confirmations separately.</p>
-  <ol class="sign-model-flow" aria-label="Current Transformer demo pipeline">
+  <ol class="sign-model-flow" aria-label="Earlier Transformer demo pipeline">
     <li><strong>INCLUDE videos</strong>Public sample clips provide the source playback.</li>
     <li><strong>Apple Vision poses</strong>Saved body and hand keypoints provide the model input.</li>
     <li><strong>Two Transformers</strong>The Hugging Face server runs the uploaded rolling and causal checkpoints.</li>
