@@ -1,0 +1,59 @@
+<link rel="stylesheet" href="/assets/include-study/study.css" />
+<section class="isl-study" id="research" aria-labelledby="isl-study-title">
+  <header class="isl-lead">
+    <p class="isl-kicker">Isolated sign recognition · Corrected INCLUDE benchmark</p>
+    <h2 id="isl-study-title">When does a model recognise a sign?</h2>
+    <p>All three models read the same body and hand measurements. A model that recognised 346 of 387 finished clips still gave 179 wrong first answers. We followed those guesses back to the movement that produced them.</p>
+    <div class="isl-actions"><a class="isl-primary" href="https://huggingface.co/spaces/spsarolkar/SignLanguageTranslate">Explore the Hugging Face demo ↗</a><a href="#movement-evidence">Inspect a movement ↓</a></div>
+  </header>
+  <nav class="isl-contents" aria-label="Research sections"><a href="#corrected-benchmark">The benchmark</a><a href="#streaming-decisions">Early answers</a><a href="#movement-evidence">Movement evidence</a><a href="#movement-eda">Data and augmentation</a><a href="#experiment-log">Experiment log</a></nav>
+  <section id="corrected-benchmark">
+    <h3>Start with the same 387 clips</h3>
+    <p>We corrected the training, validation and test assignments before fitting fresh models. Each split includes all 262 signs. Apple Vision had already extracted the landmarks on iPad. The Mac could reuse those saved measurements for training and evaluation.</p>
+    <div class="isl-table-scroll"><table class="isl-results"><caption>Correct final predictions against the dataset label</caption><thead><tr><th scope="col">Model</th><th scope="col">Train<br />3,384 clips</th><th scope="col">Validation<br />486 clips</th><th scope="col">Test<br />387 clips</th></tr></thead><tbody>
+      <tr><th scope="row">BiLSTM</th><td>3,351</td><td>412</td><td>330 <small>85.3%</small></td></tr>
+      <tr class="isl-winner"><th scope="row">Offline Transformer</th><td>3,357</td><td>446</td><td>356 <small>92.0%</small></td></tr>
+      <tr><th scope="row">Streaming Transformer</th><td>3,370</td><td>438</td><td>346 <small>89.4%</small></td></tr>
+    </tbody></table></div>
+    <p>For a completed clip, the offline Transformer is our first choice. It recognised 39 clips the BiLSTM missed. The BiLSTM recognised 13 the offline model missed. The offline and streaming Transformers each had wins over the other, 26 and 16 respectively. All three missed 12 examples. Each sign has just one or two test clips, so a single error can change a sign’s apparent ranking.</p>
+    <p><a href="/assets/include-study/per-sign-comparison.csv" download="">Download the paired results for all 262 signs (CSV)</a></p>
+  </section>
+  <section id="streaming-decisions">
+    <h3>A finished clip hides the cost of guessing early</h3>
+    <p>The original streaming rule announced a label after three matching guesses. On 143 clips, its first announcement was wrong and its final answer was right. We compared 45 policies on the validation split and selected a candidate that requires three consecutive matching checks, 1.5 seconds of observation and 80% model confidence at the moment of answering. Checks are 250 milliseconds apart.</p>
+    <div class="isl-policy"><div><strong>Original rule</strong><span class="isl-bar" aria-hidden="true"><i class="r203"></i><i class="w179"></i><i class="n5"></i></span><p><b>203</b> correct · <b>179</b> wrong · <b>5</b> withheld</p></div>
+    <div><strong>More cautious rule</strong><span class="isl-bar" aria-hidden="true"><i class="r271"></i><i class="w27"></i><i class="n89"></i></span><p><b>271</b> correct · <b>27</b> wrong · <b>89</b> withheld</p></div></div>
+    <p>The candidate answered on 298 of 387 clips. Of those answers, 90.9% were correct. Counting every clip, it gave a correct early answer on 70.0%. Median observation time among answers increased from 1.25 to 1.75 seconds. These are recorded-clip measurements. Performance on new signers, continuous signing and device processing delay are open questions.</p>
+  </section>
+  <section id="movement-evidence">
+    <h3>Find the movement behind a prediction</h3>
+    <p>The two Transformers learn which <em>moments</em> to attend to. The offline model can use later frames. The streaming model can only use what has arrived. The BiLSTM reads the saved clip forwards and backwards, then averages its internal states. To check whether a particular hand or body point mattered, we removed its measurements over a short interval and reran the frozen model.</p>
+    <div class="isl-case"><p class="isl-kicker">Case study · King</p><h4>One thumb landmark changed the answer</h4><div class="isl-shift"><b>King</b><span aria-hidden="true">→</span><b>Hat</b></div><p>On this recording the offline model chose King. Hiding the tracked base of the right thumb from <strong>0.68 to 1.08 seconds</strong> lowered the King score by <strong>78.45 percentage points</strong>. Hat became its top choice. On the streaming model’s own most sensitive interval (0.60–0.84 seconds), the same landmark removal reduced the King score by 16.76 points and King remained first.</p></div>
+    <details class="isl-case-note"><summary>White, Dress and Pen show three different outcomes</summary><ul>
+      <li><strong>White.</strong> Only the BiLSTM was correct. Its forward states contributed +0.8254 to the White-versus-Pencil score gap, its backward states contributed −0.4475, and its bias contributed +0.0302. Its final lead was only +0.4081.</li>
+      <li><strong>Dress.</strong> Both completed-clip models chose Clothing. The streaming model first chose Dress at 1.50 seconds and finished correct.</li>
+      <li><strong>Pen.</strong> All three models chose Photograph. Agreement offers little reassurance on this example.</li>
+    </ul></details>
+    <p>Across all 387 clips, giving every allowed time step equal attention reduced the offline model to 25 correct and the streaming model to 108. This shows the trained weights depend on how they distribute attention. The landmark experiment measures sensitivity to an artificial change. A qualified signer’s independent review is needed to explain the sign’s linguistic meaning.</p>
+  </section>
+  <section id="movement-eda"><h3>Does changing the training data help?</h3>
+<p>The 4,257 clips contain 273,515 pose frames across 262 words and 15 categories. Most movement is sampled every 40 milliseconds. Median durations were 2.44 seconds in training and validation, and 2.40 seconds in test. In validation, Apple Vision returned a positive confidence for 85.27% of body landmarks, 92.18% of left-hand landmarks and 88.69% of right-hand landmarks.</p>
+<p>Across 32 signs with both a success and a miss on validation, the missed clips were a median 0.38 seconds shorter. Right-hand coverage differed by just 0.10 percentage points. That small matched group suggests a timing hypothesis to test.</p>
+<p>When we fixed both wrists at their starting positions but let the fingers move, offline Transformer accuracy fell from 446 to 10 correct out of 486 validation clips. Preserving the wrist paths while freezing each hand’s finger layout gave 105 correct. Both the location of the hands and how the fingers move affected this checkpoint. In a second control, we reversed the order of the same wrist positions and kept the finger layouts in their original order. The three models then recognised 113, 139 and 169 validation clips respectively. This probes timing while preserving the set of wrist positions. It can still produce unnatural arm movements.</p>
+<p>We also examined when movement matters. Holding motion in each quarter at a single pose hurt all three checkpoints most in the second quarter. On the 387 test clips, correct predictions fell from 330 to 201 for the BiLSTM, 356 to 204 for the offline Transformer, and 346 to 161 for the streaming model. These artificial holds show sensitivity to timing. They do not recreate naturally occurring signing variations.</p>
+<div class="isl-table-scroll"><table class="isl-results"><caption>Transformation trial · offline Transformer, validation only</caption><thead><tr><th scope="col">Condition</th><th scope="col">Correct / 486</th></tr></thead><tbody><tr><th scope="row">Original checkpoint</th><td>446</td></tr><tr><th scope="row">Four more epochs, unchanged inputs</th><td>453</td></tr><tr><th scope="row">Four more epochs, mild scale and timing changes</th><td>451</td></tr></tbody></table></div>
+<p>The augmented model recovered one example the matched control missed and lost three the control got right. We kept the original comparison checkpoints. Additional training alone accounted for the apparent improvement over the original 446. This comparison used validation only.</p>
+<p>Another experiment averaged the three frozen models’ class probabilities equally on completed validation clips. It got <strong>461 of 486</strong> correct, rescuing 19 offline Transformer misses and losing four of its hits. The macro-F1 score across signs rose from 0.912 to 0.944. This option requires three model passes. Timing on target hardware and new-signer testing would help decide whether the gain justifies the cost.</p><p><a href="/assets/include-study/movement-analysis.json" download="">Download aggregate movement controls and matched validation experiments (JSON)</a></p></section>
+
+  <section id="experiment-log">
+    <h3>How we reached the decision</h3>
+    <ol class="isl-log">
+      <li><strong>Correct the split.</strong> Verify clip IDs and label coverage in the versioned manifest. Old checkpoints had seen some newly designated test clips, so we trained fresh weights.</li>
+      <li><strong>Freeze and replay.</strong> Select each checkpoint on validation, then replay every clip in the same corrected split. Join model outputs to the source reference and count each prediction once.</li>
+      <li><strong>Keep the disagreements.</strong> Compare model pairs on the very same clips. Include shared misses, the counterexamples each model gets right, and withheld early guesses.</li>
+      <li><strong>Change one input at a time.</strong> Reconstruct attention and recurrent states, compare matched sampling and attention controls, then test time windows, body regions and individual landmarks.</li>
+      <li><strong>Choose for the user’s task.</strong> Prefer the offline Transformer for completed clips. Treat early streaming answers as provisional. A prospective test with new signers and separate device latency measurements will inform a live-camera release.</li>
+    </ol>
+    <div class="isl-sources"><a href="/assets/include-study/research-record.json" download="">Download the evidence record (JSON)</a><a href="https://huggingface.co/datasets/ai4bharat/INCLUDE">Original INCLUDE dataset ↗</a><a href="https://github.com/spsarolkar/SignLanguageTranslate">Project source ↗</a><a href="https://sunilsarolkar.in/projects/ISL-IndianSignLanguageTranslation">Personal research site ↗</a></div>
+  </section>
+</section>

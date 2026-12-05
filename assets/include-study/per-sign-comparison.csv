@@ -1,0 +1,787 @@
+a,b,reference,support,both_correct,a_only,b_only,both_wrong,different_predictions
+BiLSTM,Transformer,Actor,1,1,0,0,0,0
+BiLSTM,Transformer,Adult,2,2,0,0,0,0
+BiLSTM,Transformer,Afternoon,1,1,0,0,0,0
+BiLSTM,Transformer,Alright,2,2,0,0,0,0
+BiLSTM,Transformer,Animal,2,2,0,0,0,0
+BiLSTM,Transformer,Artist,1,1,0,0,0,0
+BiLSTM,Transformer,Attack,1,1,0,0,0,0
+BiLSTM,Transformer,Author,1,1,0,0,0,0
+BiLSTM,Transformer,Baby,2,1,1,0,0,1
+BiLSTM,Transformer,Bag,1,1,0,0,0,0
+BiLSTM,Transformer,Ball,1,1,0,0,0,0
+BiLSTM,Transformer,Bank,2,2,0,0,0,0
+BiLSTM,Transformer,Bathroom,1,1,0,0,0,0
+BiLSTM,Transformer,Beautiful,1,1,0,0,0,0
+BiLSTM,Transformer,Bed,1,1,0,0,0,0
+BiLSTM,Transformer,Bedroom,1,1,0,0,0,0
+BiLSTM,Transformer,Bicycle,2,2,0,0,0,0
+BiLSTM,Transformer,Bill,1,1,0,0,0,0
+BiLSTM,Transformer,Bird,2,2,0,0,0,0
+BiLSTM,Transformer,Black,2,1,1,0,0,1
+BiLSTM,Transformer,Blind,1,1,0,0,0,0
+BiLSTM,Transformer,Blue,2,1,0,1,0,1
+BiLSTM,Transformer,Boat,2,2,0,0,0,0
+BiLSTM,Transformer,Book,1,1,0,0,0,0
+BiLSTM,Transformer,Box,1,1,0,0,0,0
+BiLSTM,Transformer,Boy,2,2,0,0,0,0
+BiLSTM,Transformer,Brother,2,1,0,0,1,0
+BiLSTM,Transformer,Brown,2,2,0,0,0,0
+BiLSTM,Transformer,Bus,2,1,0,0,1,1
+BiLSTM,Transformer,Camera,1,1,0,0,0,0
+BiLSTM,Transformer,Car,2,2,0,0,0,0
+BiLSTM,Transformer,Card,1,0,0,0,1,0
+BiLSTM,Transformer,Cat,2,2,0,0,0,0
+BiLSTM,Transformer,Cell phone,1,1,0,0,0,0
+BiLSTM,Transformer,Chair,1,1,0,0,0,0
+BiLSTM,Transformer,Child,2,0,0,2,0,2
+BiLSTM,Transformer,City,2,2,0,0,0,0
+BiLSTM,Transformer,Clock,1,1,0,0,0,0
+BiLSTM,Transformer,Clothing,2,1,0,1,0,1
+BiLSTM,Transformer,Colour,2,2,0,0,0,0
+BiLSTM,Transformer,Computer,1,0,0,1,0,1
+BiLSTM,Transformer,Court,2,2,0,0,0,0
+BiLSTM,Transformer,Cow,2,2,0,0,0,0
+BiLSTM,Transformer,Crowd,2,1,0,0,1,1
+BiLSTM,Transformer,Daughter,2,2,0,0,0,0
+BiLSTM,Transformer,Deaf,1,1,0,0,0,0
+BiLSTM,Transformer,Death,1,1,0,0,0,0
+BiLSTM,Transformer,Doctor,1,1,0,0,0,0
+BiLSTM,Transformer,Dog,2,0,0,1,1,2
+BiLSTM,Transformer,Door,1,1,0,0,0,0
+BiLSTM,Transformer,Dream,1,1,0,0,0,0
+BiLSTM,Transformer,Dress,2,0,1,0,1,1
+BiLSTM,Transformer,Election,1,0,0,1,0,1
+BiLSTM,Transformer,Energy,1,1,0,0,0,0
+BiLSTM,Transformer,Evening,1,1,0,0,0,0
+BiLSTM,Transformer,Ex. Monsoon,1,1,0,0,0,0
+BiLSTM,Transformer,Exercise,1,1,0,0,0,0
+BiLSTM,Transformer,Fall,1,0,1,0,0,1
+BiLSTM,Transformer,Family,2,2,0,0,0,0
+BiLSTM,Transformer,Fan,1,1,0,0,0,0
+BiLSTM,Transformer,Father,2,2,0,0,0,0
+BiLSTM,Transformer,Fish,2,2,0,0,0,0
+BiLSTM,Transformer,Friday,1,1,0,0,0,0
+BiLSTM,Transformer,Friend,2,0,2,0,0,2
+BiLSTM,Transformer,Gift,1,1,0,0,0,0
+BiLSTM,Transformer,Girl,2,1,0,1,0,1
+BiLSTM,Transformer,God,1,0,0,0,1,1
+BiLSTM,Transformer,Good Morning,2,1,0,1,0,1
+BiLSTM,Transformer,Good afternoon,2,2,0,0,0,0
+BiLSTM,Transformer,Good evening,2,2,0,0,0,0
+BiLSTM,Transformer,Good night,2,2,0,0,0,0
+BiLSTM,Transformer,Grandfather,2,2,0,0,0,0
+BiLSTM,Transformer,Grandmother,2,2,0,0,0,0
+BiLSTM,Transformer,Green,2,1,0,1,0,1
+BiLSTM,Transformer,Grey,2,1,0,1,0,1
+BiLSTM,Transformer,Ground,2,2,0,0,0,0
+BiLSTM,Transformer,Gun,1,1,0,0,0,0
+BiLSTM,Transformer,Hat,2,1,0,0,1,1
+BiLSTM,Transformer,Hello,2,2,0,0,0,0
+BiLSTM,Transformer,Horse,2,2,0,0,0,0
+BiLSTM,Transformer,Hospital,2,2,0,0,0,0
+BiLSTM,Transformer,Hour,1,1,0,0,0,0
+BiLSTM,Transformer,House,2,2,0,0,0,0
+BiLSTM,Transformer,How are you,2,2,0,0,0,0
+BiLSTM,Transformer,Husband,2,1,0,1,0,1
+BiLSTM,Transformer,I,2,1,0,0,1,0
+BiLSTM,Transformer,India,2,2,0,0,0,0
+BiLSTM,Transformer,Job,1,1,0,0,0,0
+BiLSTM,Transformer,Key,1,1,0,0,0,0
+BiLSTM,Transformer,King,2,1,0,1,0,1
+BiLSTM,Transformer,Kitchen,1,1,0,0,0,0
+BiLSTM,Transformer,Lamp,1,1,0,0,0,0
+BiLSTM,Transformer,Laptop,1,1,0,0,0,0
+BiLSTM,Transformer,Lawyer,1,1,0,0,0,0
+BiLSTM,Transformer,Letter,1,1,0,0,0,0
+BiLSTM,Transformer,Library,2,2,0,0,0,0
+BiLSTM,Transformer,Location,2,2,0,0,0,0
+BiLSTM,Transformer,Lock,1,1,0,0,0,0
+BiLSTM,Transformer,Man,2,1,0,0,1,0
+BiLSTM,Transformer,Manager,1,1,0,0,0,0
+BiLSTM,Transformer,Market,2,2,0,0,0,0
+BiLSTM,Transformer,Marriage,1,1,0,0,0,0
+BiLSTM,Transformer,Mean,1,1,0,0,0,0
+BiLSTM,Transformer,Medicine,1,1,0,0,0,0
+BiLSTM,Transformer,Minute,1,1,0,0,0,0
+BiLSTM,Transformer,Monday,1,1,0,0,0,0
+BiLSTM,Transformer,Money,1,0,0,1,0,1
+BiLSTM,Transformer,Month,1,1,0,0,0,0
+BiLSTM,Transformer,Morning,1,1,0,0,0,0
+BiLSTM,Transformer,Mother,2,2,0,0,0,0
+BiLSTM,Transformer,Mouse,2,2,0,0,0,0
+BiLSTM,Transformer,Neighbour,2,2,0,0,0,0
+BiLSTM,Transformer,Newspaper,1,1,0,0,0,0
+BiLSTM,Transformer,Nice,1,1,0,0,0,0
+BiLSTM,Transformer,Night,1,0,1,0,0,1
+BiLSTM,Transformer,Office,2,0,1,1,0,2
+BiLSTM,Transformer,Orange,2,2,0,0,0,0
+BiLSTM,Transformer,Page,1,0,0,1,0,1
+BiLSTM,Transformer,Paint,1,1,0,0,0,0
+BiLSTM,Transformer,Pant,2,2,0,0,0,0
+BiLSTM,Transformer,Paper,1,1,0,0,0,0
+BiLSTM,Transformer,Parent,2,2,0,0,0,0
+BiLSTM,Transformer,Park,2,2,0,0,0,0
+BiLSTM,Transformer,Patient,1,1,0,0,0,0
+BiLSTM,Transformer,Peace,1,1,0,0,0,0
+BiLSTM,Transformer,Pen,1,0,0,0,1,0
+BiLSTM,Transformer,Pencil,1,1,0,0,0,0
+BiLSTM,Transformer,Photograph,1,1,0,0,0,0
+BiLSTM,Transformer,Pink,2,2,0,0,0,0
+BiLSTM,Transformer,Plane,2,2,0,0,0,0
+BiLSTM,Transformer,Player,2,2,0,0,0,0
+BiLSTM,Transformer,Pleased,2,2,0,0,0,0
+BiLSTM,Transformer,Pocket,2,2,0,0,0,0
+BiLSTM,Transformer,Police,1,1,0,0,0,0
+BiLSTM,Transformer,President,2,2,0,0,0,0
+BiLSTM,Transformer,Price,1,1,0,0,0,0
+BiLSTM,Transformer,Priest,1,1,0,0,0,0
+BiLSTM,Transformer,Queen,2,2,0,0,0,0
+BiLSTM,Transformer,Race (ethnicity),1,1,0,0,0,0
+BiLSTM,Transformer,Radio,1,1,0,0,0,0
+BiLSTM,Transformer,Red,2,1,0,1,0,1
+BiLSTM,Transformer,Religion,1,1,0,0,0,0
+BiLSTM,Transformer,Reporter,1,0,0,1,0,1
+BiLSTM,Transformer,Restaurant,2,2,0,0,0,0
+BiLSTM,Transformer,Ring,1,1,0,0,0,0
+BiLSTM,Transformer,Saturday,1,1,0,0,0,0
+BiLSTM,Transformer,School,2,1,0,1,0,1
+BiLSTM,Transformer,Science,1,1,0,0,0,0
+BiLSTM,Transformer,Screen,1,1,0,0,0,0
+BiLSTM,Transformer,Season,1,1,0,0,0,0
+BiLSTM,Transformer,Second,1,1,0,0,0,0
+BiLSTM,Transformer,Secretary,1,0,0,1,0,1
+BiLSTM,Transformer,Shirt,2,0,0,2,0,2
+BiLSTM,Transformer,Shoes,2,2,0,0,0,0
+BiLSTM,Transformer,Sign,1,1,0,0,0,0
+BiLSTM,Transformer,Sister,2,2,0,0,0,0
+BiLSTM,Transformer,Skirt,2,2,0,0,0,0
+BiLSTM,Transformer,Soap,1,1,0,0,0,0
+BiLSTM,Transformer,Soldier,1,1,0,0,0,0
+BiLSTM,Transformer,Son,2,1,1,0,0,1
+BiLSTM,Transformer,Sport,1,1,0,0,0,0
+BiLSTM,Transformer,Spring,1,1,0,0,0,0
+BiLSTM,Transformer,Store or Shop,2,1,1,0,0,1
+BiLSTM,Transformer,Street or Road,2,2,0,0,0,0
+BiLSTM,Transformer,Student,1,1,0,0,0,0
+BiLSTM,Transformer,Suit,2,2,0,0,0,0
+BiLSTM,Transformer,Summer,1,1,0,0,0,0
+BiLSTM,Transformer,Sunday,1,1,0,0,0,0
+BiLSTM,Transformer,T-Shirt,2,1,0,0,1,1
+BiLSTM,Transformer,Table,1,1,0,0,0,0
+BiLSTM,Transformer,Teacher,1,1,0,0,0,0
+BiLSTM,Transformer,Team,1,1,0,0,0,0
+BiLSTM,Transformer,Technology,1,1,0,0,0,0
+BiLSTM,Transformer,Telephone,1,0,0,1,0,1
+BiLSTM,Transformer,Television,1,1,0,0,0,0
+BiLSTM,Transformer,Temple,2,2,0,0,0,0
+BiLSTM,Transformer,Thank you,2,2,0,0,0,0
+BiLSTM,Transformer,Thursday,1,1,0,0,0,0
+BiLSTM,Transformer,Time,1,1,0,0,0,0
+BiLSTM,Transformer,Today,1,1,0,0,0,0
+BiLSTM,Transformer,Tomorrow,1,0,1,0,0,1
+BiLSTM,Transformer,Tool,1,1,0,0,0,0
+BiLSTM,Transformer,Train,2,1,0,1,0,1
+BiLSTM,Transformer,Train Station,2,2,0,0,0,0
+BiLSTM,Transformer,Transportation,2,2,0,0,0,0
+BiLSTM,Transformer,Truck,2,1,0,1,0,1
+BiLSTM,Transformer,Tuesday,1,0,0,0,1,0
+BiLSTM,Transformer,Ugly,1,0,1,0,0,1
+BiLSTM,Transformer,University,2,2,0,0,0,0
+BiLSTM,Transformer,Waiter,1,1,0,0,0,0
+BiLSTM,Transformer,War,1,1,0,0,0,0
+BiLSTM,Transformer,Wednesday,1,1,0,0,0,0
+BiLSTM,Transformer,Week,1,1,0,0,0,0
+BiLSTM,Transformer,White,2,1,1,0,0,1
+BiLSTM,Transformer,Wife,2,2,0,0,0,0
+BiLSTM,Transformer,Window,1,1,0,0,0,0
+BiLSTM,Transformer,Winter,1,1,0,0,0,0
+BiLSTM,Transformer,Woman,2,2,0,0,0,0
+BiLSTM,Transformer,Year,1,0,0,0,1,0
+BiLSTM,Transformer,Yellow,2,1,0,1,0,1
+BiLSTM,Transformer,Yesterday,1,1,0,0,0,0
+BiLSTM,Transformer,alive,1,1,0,0,0,0
+BiLSTM,Transformer,bad,2,2,0,0,0,0
+BiLSTM,Transformer,big large,2,1,0,1,0,1
+BiLSTM,Transformer,cheap,1,1,0,0,0,0
+BiLSTM,Transformer,clean,1,1,0,0,0,0
+BiLSTM,Transformer,cold,2,1,0,0,1,0
+BiLSTM,Transformer,cool,2,1,0,1,0,1
+BiLSTM,Transformer,curved,1,1,0,0,0,0
+BiLSTM,Transformer,dead,1,1,0,0,0,0
+BiLSTM,Transformer,deep,1,1,0,0,0,0
+BiLSTM,Transformer,dirty,1,0,0,1,0,1
+BiLSTM,Transformer,dry,2,2,0,0,0,0
+BiLSTM,Transformer,expensive,1,0,0,1,0,1
+BiLSTM,Transformer,famous,1,1,0,0,0,0
+BiLSTM,Transformer,fast,2,2,0,0,0,0
+BiLSTM,Transformer,female,1,1,0,0,0,0
+BiLSTM,Transformer,flat,1,1,0,0,0,0
+BiLSTM,Transformer,good,2,1,0,1,0,1
+BiLSTM,Transformer,happy,2,2,0,0,0,0
+BiLSTM,Transformer,hard,1,1,0,0,0,0
+BiLSTM,Transformer,he,2,0,0,2,0,2
+BiLSTM,Transformer,healthy,2,1,0,1,0,1
+BiLSTM,Transformer,heavy,1,1,0,0,0,0
+BiLSTM,Transformer,high,1,1,0,0,0,0
+BiLSTM,Transformer,hot,2,1,0,0,1,0
+BiLSTM,Transformer,it,2,2,0,0,0,0
+BiLSTM,Transformer,light,1,1,0,0,0,0
+BiLSTM,Transformer,long,2,2,0,0,0,0
+BiLSTM,Transformer,loose,1,1,0,0,0,0
+BiLSTM,Transformer,loud,2,2,0,0,0,0
+BiLSTM,Transformer,low,1,1,0,0,0,0
+BiLSTM,Transformer,male,1,1,0,0,0,0
+BiLSTM,Transformer,narrow,2,2,0,0,0,0
+BiLSTM,Transformer,new,2,2,0,0,0,0
+BiLSTM,Transformer,old,2,2,0,0,0,0
+BiLSTM,Transformer,poor,1,1,0,0,0,0
+BiLSTM,Transformer,quiet,2,1,0,1,0,1
+BiLSTM,Transformer,rich,1,1,0,0,0,0
+BiLSTM,Transformer,sad,1,1,0,0,0,0
+BiLSTM,Transformer,shallow,1,1,0,0,0,0
+BiLSTM,Transformer,she,2,0,0,1,1,1
+BiLSTM,Transformer,short,2,1,0,1,0,1
+BiLSTM,Transformer,sick,2,2,0,0,0,0
+BiLSTM,Transformer,slow,2,2,0,0,0,0
+BiLSTM,Transformer,small little,2,2,0,0,0,0
+BiLSTM,Transformer,soft,1,1,0,0,0,0
+BiLSTM,Transformer,strong,1,1,0,0,0,0
+BiLSTM,Transformer,tall,2,2,0,0,0,0
+BiLSTM,Transformer,they,2,2,0,0,0,0
+BiLSTM,Transformer,thick,1,1,0,0,0,0
+BiLSTM,Transformer,thin,1,1,0,0,0,0
+BiLSTM,Transformer,tight,1,1,0,0,0,0
+BiLSTM,Transformer,train ticket,2,2,0,0,0,0
+BiLSTM,Transformer,warm,2,1,0,1,0,1
+BiLSTM,Transformer,we,2,2,0,0,0,0
+BiLSTM,Transformer,weak,1,1,0,0,0,0
+BiLSTM,Transformer,wet,2,1,0,1,0,1
+BiLSTM,Transformer,wide,2,2,0,0,0,0
+BiLSTM,Transformer,you,2,1,0,0,1,0
+BiLSTM,Transformer,you (plural),2,2,0,0,0,0
+BiLSTM,Transformer,young,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Actor,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Adult,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Afternoon,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Alright,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Animal,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Artist,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Attack,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Author,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Baby,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Bag,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Ball,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Bank,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Bathroom,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Beautiful,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Bed,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Bedroom,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Bicycle,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Bill,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Bird,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Black,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Blind,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Blue,2,1,0,0,1,0
+BiLSTM,Streaming Transformer,Boat,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Book,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Box,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Boy,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Brother,2,1,0,0,1,0
+BiLSTM,Streaming Transformer,Brown,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Bus,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Camera,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Car,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Card,1,0,0,0,1,0
+BiLSTM,Streaming Transformer,Cat,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Cell phone,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Chair,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Child,2,0,0,2,0,2
+BiLSTM,Streaming Transformer,City,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Clock,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Clothing,2,0,1,1,0,2
+BiLSTM,Streaming Transformer,Colour,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Computer,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Court,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Cow,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Crowd,2,1,0,0,1,1
+BiLSTM,Streaming Transformer,Daughter,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Deaf,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Death,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Doctor,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Dog,2,0,0,1,1,1
+BiLSTM,Streaming Transformer,Door,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Dream,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Dress,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Election,1,0,0,0,1,1
+BiLSTM,Streaming Transformer,Energy,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Evening,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Ex. Monsoon,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Exercise,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Fall,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Family,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Fan,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Father,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Fish,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Friday,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Friend,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Gift,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Girl,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,God,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Good Morning,2,1,0,0,1,1
+BiLSTM,Streaming Transformer,Good afternoon,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Good evening,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Good night,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Grandfather,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Grandmother,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Green,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Grey,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Ground,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Gun,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Hat,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Hello,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Horse,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Hospital,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Hour,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,House,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,How are you,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Husband,2,1,0,0,1,0
+BiLSTM,Streaming Transformer,I,2,0,1,0,1,1
+BiLSTM,Streaming Transformer,India,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Job,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Key,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,King,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Kitchen,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Lamp,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Laptop,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Lawyer,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Letter,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Library,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Location,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Lock,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Man,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Manager,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Market,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Marriage,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Mean,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Medicine,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Minute,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Monday,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Money,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Month,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Morning,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Mother,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Mouse,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Neighbour,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Newspaper,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Nice,1,0,1,0,0,1
+BiLSTM,Streaming Transformer,Night,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Office,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Orange,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Page,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Paint,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Pant,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Paper,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Parent,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Park,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Patient,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Peace,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Pen,1,0,0,0,1,0
+BiLSTM,Streaming Transformer,Pencil,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Photograph,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Pink,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Plane,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Player,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Pleased,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Pocket,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Police,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,President,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Price,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Priest,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Queen,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Race (ethnicity),1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Radio,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Red,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Religion,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Reporter,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Restaurant,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Ring,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Saturday,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,School,2,1,0,0,1,1
+BiLSTM,Streaming Transformer,Science,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Screen,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Season,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Second,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Secretary,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Shirt,2,0,0,2,0,2
+BiLSTM,Streaming Transformer,Shoes,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Sign,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Sister,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Skirt,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Soap,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Soldier,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Son,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Sport,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Spring,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Store or Shop,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Street or Road,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Student,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Suit,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Summer,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Sunday,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,T-Shirt,2,1,0,0,1,1
+BiLSTM,Streaming Transformer,Table,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Teacher,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Team,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Technology,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Telephone,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Television,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Temple,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Thank you,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Thursday,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Time,1,0,1,0,0,1
+BiLSTM,Streaming Transformer,Today,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Tomorrow,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Tool,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Train,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Train Station,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Transportation,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Truck,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Tuesday,1,0,0,0,1,1
+BiLSTM,Streaming Transformer,Ugly,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,University,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Waiter,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,War,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Wednesday,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Week,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,White,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Wife,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,Window,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Winter,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,Woman,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,Year,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,Yellow,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,Yesterday,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,alive,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,bad,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,big large,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,cheap,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,clean,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,cold,2,1,0,0,1,0
+BiLSTM,Streaming Transformer,cool,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,curved,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,dead,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,deep,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,dirty,1,0,0,1,0,1
+BiLSTM,Streaming Transformer,dry,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,expensive,1,0,0,0,1,0
+BiLSTM,Streaming Transformer,famous,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,fast,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,female,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,flat,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,good,2,1,0,0,1,1
+BiLSTM,Streaming Transformer,happy,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,hard,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,he,2,0,0,2,0,2
+BiLSTM,Streaming Transformer,healthy,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,heavy,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,high,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,hot,2,0,1,0,1,1
+BiLSTM,Streaming Transformer,it,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,light,1,0,1,0,0,1
+BiLSTM,Streaming Transformer,long,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,loose,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,loud,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,low,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,male,1,0,1,0,0,1
+BiLSTM,Streaming Transformer,narrow,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,new,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,old,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,poor,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,quiet,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,rich,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,sad,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,shallow,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,she,2,0,0,1,1,1
+BiLSTM,Streaming Transformer,short,2,1,0,0,1,1
+BiLSTM,Streaming Transformer,sick,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,slow,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,small little,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,soft,1,0,1,0,0,1
+BiLSTM,Streaming Transformer,strong,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,tall,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,they,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,thick,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,thin,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,tight,1,1,0,0,0,0
+BiLSTM,Streaming Transformer,train ticket,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,warm,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,we,2,1,1,0,0,1
+BiLSTM,Streaming Transformer,weak,1,0,1,0,0,1
+BiLSTM,Streaming Transformer,wet,2,1,0,1,0,1
+BiLSTM,Streaming Transformer,wide,2,2,0,0,0,0
+BiLSTM,Streaming Transformer,you,2,0,1,0,1,2
+BiLSTM,Streaming Transformer,you (plural),2,2,0,0,0,0
+BiLSTM,Streaming Transformer,young,2,2,0,0,0,0
+Transformer,Streaming Transformer,Actor,1,1,0,0,0,0
+Transformer,Streaming Transformer,Adult,2,2,0,0,0,0
+Transformer,Streaming Transformer,Afternoon,1,1,0,0,0,0
+Transformer,Streaming Transformer,Alright,2,2,0,0,0,0
+Transformer,Streaming Transformer,Animal,2,2,0,0,0,0
+Transformer,Streaming Transformer,Artist,1,1,0,0,0,0
+Transformer,Streaming Transformer,Attack,1,1,0,0,0,0
+Transformer,Streaming Transformer,Author,1,1,0,0,0,0
+Transformer,Streaming Transformer,Baby,2,1,0,0,1,0
+Transformer,Streaming Transformer,Bag,1,1,0,0,0,0
+Transformer,Streaming Transformer,Ball,1,1,0,0,0,0
+Transformer,Streaming Transformer,Bank,2,2,0,0,0,0
+Transformer,Streaming Transformer,Bathroom,1,1,0,0,0,0
+Transformer,Streaming Transformer,Beautiful,1,1,0,0,0,0
+Transformer,Streaming Transformer,Bed,1,1,0,0,0,0
+Transformer,Streaming Transformer,Bedroom,1,1,0,0,0,0
+Transformer,Streaming Transformer,Bicycle,2,1,1,0,0,1
+Transformer,Streaming Transformer,Bill,1,1,0,0,0,0
+Transformer,Streaming Transformer,Bird,2,2,0,0,0,0
+Transformer,Streaming Transformer,Black,2,1,0,1,0,1
+Transformer,Streaming Transformer,Blind,1,1,0,0,0,0
+Transformer,Streaming Transformer,Blue,2,1,1,0,0,1
+Transformer,Streaming Transformer,Boat,2,2,0,0,0,0
+Transformer,Streaming Transformer,Book,1,1,0,0,0,0
+Transformer,Streaming Transformer,Box,1,1,0,0,0,0
+Transformer,Streaming Transformer,Boy,2,1,1,0,0,1
+Transformer,Streaming Transformer,Brother,2,1,0,0,1,0
+Transformer,Streaming Transformer,Brown,2,2,0,0,0,0
+Transformer,Streaming Transformer,Bus,2,1,0,1,0,1
+Transformer,Streaming Transformer,Camera,1,1,0,0,0,0
+Transformer,Streaming Transformer,Car,2,2,0,0,0,0
+Transformer,Streaming Transformer,Card,1,0,0,0,1,0
+Transformer,Streaming Transformer,Cat,2,2,0,0,0,0
+Transformer,Streaming Transformer,Cell phone,1,1,0,0,0,0
+Transformer,Streaming Transformer,Chair,1,1,0,0,0,0
+Transformer,Streaming Transformer,Child,2,2,0,0,0,0
+Transformer,Streaming Transformer,City,2,2,0,0,0,0
+Transformer,Streaming Transformer,Clock,1,1,0,0,0,0
+Transformer,Streaming Transformer,Clothing,2,1,1,0,0,1
+Transformer,Streaming Transformer,Colour,2,2,0,0,0,0
+Transformer,Streaming Transformer,Computer,1,1,0,0,0,0
+Transformer,Streaming Transformer,Court,2,2,0,0,0,0
+Transformer,Streaming Transformer,Cow,2,2,0,0,0,0
+Transformer,Streaming Transformer,Crowd,2,1,0,0,1,1
+Transformer,Streaming Transformer,Daughter,2,2,0,0,0,0
+Transformer,Streaming Transformer,Deaf,1,1,0,0,0,0
+Transformer,Streaming Transformer,Death,1,1,0,0,0,0
+Transformer,Streaming Transformer,Doctor,1,1,0,0,0,0
+Transformer,Streaming Transformer,Dog,2,1,0,0,1,1
+Transformer,Streaming Transformer,Door,1,1,0,0,0,0
+Transformer,Streaming Transformer,Dream,1,1,0,0,0,0
+Transformer,Streaming Transformer,Dress,2,0,0,2,0,2
+Transformer,Streaming Transformer,Election,1,0,1,0,0,1
+Transformer,Streaming Transformer,Energy,1,1,0,0,0,0
+Transformer,Streaming Transformer,Evening,1,1,0,0,0,0
+Transformer,Streaming Transformer,Ex. Monsoon,1,1,0,0,0,0
+Transformer,Streaming Transformer,Exercise,1,1,0,0,0,0
+Transformer,Streaming Transformer,Fall,1,0,0,1,0,1
+Transformer,Streaming Transformer,Family,2,2,0,0,0,0
+Transformer,Streaming Transformer,Fan,1,1,0,0,0,0
+Transformer,Streaming Transformer,Father,2,2,0,0,0,0
+Transformer,Streaming Transformer,Fish,2,2,0,0,0,0
+Transformer,Streaming Transformer,Friday,1,1,0,0,0,0
+Transformer,Streaming Transformer,Friend,2,0,0,1,1,1
+Transformer,Streaming Transformer,Gift,1,1,0,0,0,0
+Transformer,Streaming Transformer,Girl,2,2,0,0,0,0
+Transformer,Streaming Transformer,God,1,0,0,1,0,1
+Transformer,Streaming Transformer,Good Morning,2,1,1,0,0,1
+Transformer,Streaming Transformer,Good afternoon,2,1,1,0,0,1
+Transformer,Streaming Transformer,Good evening,2,2,0,0,0,0
+Transformer,Streaming Transformer,Good night,2,2,0,0,0,0
+Transformer,Streaming Transformer,Grandfather,2,2,0,0,0,0
+Transformer,Streaming Transformer,Grandmother,2,2,0,0,0,0
+Transformer,Streaming Transformer,Green,2,2,0,0,0,0
+Transformer,Streaming Transformer,Grey,2,2,0,0,0,0
+Transformer,Streaming Transformer,Ground,2,2,0,0,0,0
+Transformer,Streaming Transformer,Gun,1,1,0,0,0,0
+Transformer,Streaming Transformer,Hat,2,1,0,1,0,1
+Transformer,Streaming Transformer,Hello,2,2,0,0,0,0
+Transformer,Streaming Transformer,Horse,2,2,0,0,0,0
+Transformer,Streaming Transformer,Hospital,2,2,0,0,0,0
+Transformer,Streaming Transformer,Hour,1,1,0,0,0,0
+Transformer,Streaming Transformer,House,2,2,0,0,0,0
+Transformer,Streaming Transformer,How are you,2,2,0,0,0,0
+Transformer,Streaming Transformer,Husband,2,1,1,0,0,1
+Transformer,Streaming Transformer,I,2,0,1,0,1,1
+Transformer,Streaming Transformer,India,2,2,0,0,0,0
+Transformer,Streaming Transformer,Job,1,1,0,0,0,0
+Transformer,Streaming Transformer,Key,1,1,0,0,0,0
+Transformer,Streaming Transformer,King,2,2,0,0,0,0
+Transformer,Streaming Transformer,Kitchen,1,1,0,0,0,0
+Transformer,Streaming Transformer,Lamp,1,1,0,0,0,0
+Transformer,Streaming Transformer,Laptop,1,1,0,0,0,0
+Transformer,Streaming Transformer,Lawyer,1,1,0,0,0,0
+Transformer,Streaming Transformer,Letter,1,1,0,0,0,0
+Transformer,Streaming Transformer,Library,2,2,0,0,0,0
+Transformer,Streaming Transformer,Location,2,2,0,0,0,0
+Transformer,Streaming Transformer,Lock,1,1,0,0,0,0
+Transformer,Streaming Transformer,Man,2,1,0,1,0,1
+Transformer,Streaming Transformer,Manager,1,1,0,0,0,0
+Transformer,Streaming Transformer,Market,2,2,0,0,0,0
+Transformer,Streaming Transformer,Marriage,1,1,0,0,0,0
+Transformer,Streaming Transformer,Mean,1,1,0,0,0,0
+Transformer,Streaming Transformer,Medicine,1,1,0,0,0,0
+Transformer,Streaming Transformer,Minute,1,1,0,0,0,0
+Transformer,Streaming Transformer,Monday,1,1,0,0,0,0
+Transformer,Streaming Transformer,Money,1,1,0,0,0,0
+Transformer,Streaming Transformer,Month,1,1,0,0,0,0
+Transformer,Streaming Transformer,Morning,1,1,0,0,0,0
+Transformer,Streaming Transformer,Mother,2,2,0,0,0,0
+Transformer,Streaming Transformer,Mouse,2,2,0,0,0,0
+Transformer,Streaming Transformer,Neighbour,2,2,0,0,0,0
+Transformer,Streaming Transformer,Newspaper,1,1,0,0,0,0
+Transformer,Streaming Transformer,Nice,1,0,1,0,0,1
+Transformer,Streaming Transformer,Night,1,0,0,1,0,1
+Transformer,Streaming Transformer,Office,2,1,0,1,0,1
+Transformer,Streaming Transformer,Orange,2,1,1,0,0,1
+Transformer,Streaming Transformer,Page,1,1,0,0,0,0
+Transformer,Streaming Transformer,Paint,1,1,0,0,0,0
+Transformer,Streaming Transformer,Pant,2,2,0,0,0,0
+Transformer,Streaming Transformer,Paper,1,1,0,0,0,0
+Transformer,Streaming Transformer,Parent,2,2,0,0,0,0
+Transformer,Streaming Transformer,Park,2,2,0,0,0,0
+Transformer,Streaming Transformer,Patient,1,1,0,0,0,0
+Transformer,Streaming Transformer,Peace,1,1,0,0,0,0
+Transformer,Streaming Transformer,Pen,1,0,0,0,1,0
+Transformer,Streaming Transformer,Pencil,1,1,0,0,0,0
+Transformer,Streaming Transformer,Photograph,1,1,0,0,0,0
+Transformer,Streaming Transformer,Pink,2,2,0,0,0,0
+Transformer,Streaming Transformer,Plane,2,2,0,0,0,0
+Transformer,Streaming Transformer,Player,2,2,0,0,0,0
+Transformer,Streaming Transformer,Pleased,2,2,0,0,0,0
+Transformer,Streaming Transformer,Pocket,2,2,0,0,0,0
+Transformer,Streaming Transformer,Police,1,1,0,0,0,0
+Transformer,Streaming Transformer,President,2,1,1,0,0,1
+Transformer,Streaming Transformer,Price,1,1,0,0,0,0
+Transformer,Streaming Transformer,Priest,1,1,0,0,0,0
+Transformer,Streaming Transformer,Queen,2,2,0,0,0,0
+Transformer,Streaming Transformer,Race (ethnicity),1,1,0,0,0,0
+Transformer,Streaming Transformer,Radio,1,1,0,0,0,0
+Transformer,Streaming Transformer,Red,2,2,0,0,0,0
+Transformer,Streaming Transformer,Religion,1,1,0,0,0,0
+Transformer,Streaming Transformer,Reporter,1,1,0,0,0,0
+Transformer,Streaming Transformer,Restaurant,2,2,0,0,0,0
+Transformer,Streaming Transformer,Ring,1,1,0,0,0,0
+Transformer,Streaming Transformer,Saturday,1,1,0,0,0,0
+Transformer,Streaming Transformer,School,2,1,1,0,0,1
+Transformer,Streaming Transformer,Science,1,1,0,0,0,0
+Transformer,Streaming Transformer,Screen,1,1,0,0,0,0
+Transformer,Streaming Transformer,Season,1,1,0,0,0,0
+Transformer,Streaming Transformer,Second,1,1,0,0,0,0
+Transformer,Streaming Transformer,Secretary,1,1,0,0,0,0
+Transformer,Streaming Transformer,Shirt,2,2,0,0,0,0
+Transformer,Streaming Transformer,Shoes,2,1,1,0,0,1
+Transformer,Streaming Transformer,Sign,1,1,0,0,0,0
+Transformer,Streaming Transformer,Sister,2,2,0,0,0,0
+Transformer,Streaming Transformer,Skirt,2,2,0,0,0,0
+Transformer,Streaming Transformer,Soap,1,1,0,0,0,0
+Transformer,Streaming Transformer,Soldier,1,1,0,0,0,0
+Transformer,Streaming Transformer,Son,2,1,0,1,0,1
+Transformer,Streaming Transformer,Sport,1,1,0,0,0,0
+Transformer,Streaming Transformer,Spring,1,1,0,0,0,0
+Transformer,Streaming Transformer,Store or Shop,2,1,0,1,0,1
+Transformer,Streaming Transformer,Street or Road,2,2,0,0,0,0
+Transformer,Streaming Transformer,Student,1,1,0,0,0,0
+Transformer,Streaming Transformer,Suit,2,2,0,0,0,0
+Transformer,Streaming Transformer,Summer,1,1,0,0,0,0
+Transformer,Streaming Transformer,Sunday,1,1,0,0,0,0
+Transformer,Streaming Transformer,T-Shirt,2,1,0,0,1,1
+Transformer,Streaming Transformer,Table,1,1,0,0,0,0
+Transformer,Streaming Transformer,Teacher,1,1,0,0,0,0
+Transformer,Streaming Transformer,Team,1,1,0,0,0,0
+Transformer,Streaming Transformer,Technology,1,1,0,0,0,0
+Transformer,Streaming Transformer,Telephone,1,1,0,0,0,0
+Transformer,Streaming Transformer,Television,1,1,0,0,0,0
+Transformer,Streaming Transformer,Temple,2,2,0,0,0,0
+Transformer,Streaming Transformer,Thank you,2,2,0,0,0,0
+Transformer,Streaming Transformer,Thursday,1,1,0,0,0,0
+Transformer,Streaming Transformer,Time,1,0,1,0,0,1
+Transformer,Streaming Transformer,Today,1,1,0,0,0,0
+Transformer,Streaming Transformer,Tomorrow,1,0,0,1,0,1
+Transformer,Streaming Transformer,Tool,1,1,0,0,0,0
+Transformer,Streaming Transformer,Train,2,2,0,0,0,0
+Transformer,Streaming Transformer,Train Station,2,2,0,0,0,0
+Transformer,Streaming Transformer,Transportation,2,2,0,0,0,0
+Transformer,Streaming Transformer,Truck,2,2,0,0,0,0
+Transformer,Streaming Transformer,Tuesday,1,0,0,0,1,1
+Transformer,Streaming Transformer,Ugly,1,0,0,1,0,1
+Transformer,Streaming Transformer,University,2,2,0,0,0,0
+Transformer,Streaming Transformer,Waiter,1,1,0,0,0,0
+Transformer,Streaming Transformer,War,1,1,0,0,0,0
+Transformer,Streaming Transformer,Wednesday,1,1,0,0,0,0
+Transformer,Streaming Transformer,Week,1,1,0,0,0,0
+Transformer,Streaming Transformer,White,2,1,0,0,1,1
+Transformer,Streaming Transformer,Wife,2,2,0,0,0,0
+Transformer,Streaming Transformer,Window,1,1,0,0,0,0
+Transformer,Streaming Transformer,Winter,1,1,0,0,0,0
+Transformer,Streaming Transformer,Woman,2,1,1,0,0,1
+Transformer,Streaming Transformer,Year,1,0,0,1,0,1
+Transformer,Streaming Transformer,Yellow,2,2,0,0,0,0
+Transformer,Streaming Transformer,Yesterday,1,1,0,0,0,0
+Transformer,Streaming Transformer,alive,1,1,0,0,0,0
+Transformer,Streaming Transformer,bad,2,2,0,0,0,0
+Transformer,Streaming Transformer,big large,2,2,0,0,0,0
+Transformer,Streaming Transformer,cheap,1,1,0,0,0,0
+Transformer,Streaming Transformer,clean,1,1,0,0,0,0
+Transformer,Streaming Transformer,cold,2,1,0,0,1,0
+Transformer,Streaming Transformer,cool,2,2,0,0,0,0
+Transformer,Streaming Transformer,curved,1,1,0,0,0,0
+Transformer,Streaming Transformer,dead,1,1,0,0,0,0
+Transformer,Streaming Transformer,deep,1,1,0,0,0,0
+Transformer,Streaming Transformer,dirty,1,1,0,0,0,0
+Transformer,Streaming Transformer,dry,2,2,0,0,0,0
+Transformer,Streaming Transformer,expensive,1,0,1,0,0,1
+Transformer,Streaming Transformer,famous,1,1,0,0,0,0
+Transformer,Streaming Transformer,fast,2,2,0,0,0,0
+Transformer,Streaming Transformer,female,1,1,0,0,0,0
+Transformer,Streaming Transformer,flat,1,1,0,0,0,0
+Transformer,Streaming Transformer,good,2,1,1,0,0,1
+Transformer,Streaming Transformer,happy,2,2,0,0,0,0
+Transformer,Streaming Transformer,hard,1,1,0,0,0,0
+Transformer,Streaming Transformer,he,2,2,0,0,0,0
+Transformer,Streaming Transformer,healthy,2,2,0,0,0,0
+Transformer,Streaming Transformer,heavy,1,1,0,0,0,0
+Transformer,Streaming Transformer,high,1,1,0,0,0,0
+Transformer,Streaming Transformer,hot,2,0,1,0,1,1
+Transformer,Streaming Transformer,it,2,2,0,0,0,0
+Transformer,Streaming Transformer,light,1,0,1,0,0,1
+Transformer,Streaming Transformer,long,2,2,0,0,0,0
+Transformer,Streaming Transformer,loose,1,1,0,0,0,0
+Transformer,Streaming Transformer,loud,2,2,0,0,0,0
+Transformer,Streaming Transformer,low,1,1,0,0,0,0
+Transformer,Streaming Transformer,male,1,0,1,0,0,1
+Transformer,Streaming Transformer,narrow,2,2,0,0,0,0
+Transformer,Streaming Transformer,new,2,2,0,0,0,0
+Transformer,Streaming Transformer,old,2,2,0,0,0,0
+Transformer,Streaming Transformer,poor,1,1,0,0,0,0
+Transformer,Streaming Transformer,quiet,2,2,0,0,0,0
+Transformer,Streaming Transformer,rich,1,1,0,0,0,0
+Transformer,Streaming Transformer,sad,1,1,0,0,0,0
+Transformer,Streaming Transformer,shallow,1,1,0,0,0,0
+Transformer,Streaming Transformer,she,2,1,0,0,1,0
+Transformer,Streaming Transformer,short,2,1,1,0,0,1
+Transformer,Streaming Transformer,sick,2,2,0,0,0,0
+Transformer,Streaming Transformer,slow,2,2,0,0,0,0
+Transformer,Streaming Transformer,small little,2,2,0,0,0,0
+Transformer,Streaming Transformer,soft,1,0,1,0,0,1
+Transformer,Streaming Transformer,strong,1,1,0,0,0,0
+Transformer,Streaming Transformer,tall,2,2,0,0,0,0
+Transformer,Streaming Transformer,they,2,2,0,0,0,0
+Transformer,Streaming Transformer,thick,1,1,0,0,0,0
+Transformer,Streaming Transformer,thin,1,1,0,0,0,0
+Transformer,Streaming Transformer,tight,1,1,0,0,0,0
+Transformer,Streaming Transformer,train ticket,2,2,0,0,0,0
+Transformer,Streaming Transformer,warm,2,2,0,0,0,0
+Transformer,Streaming Transformer,we,2,1,1,0,0,1
+Transformer,Streaming Transformer,weak,1,0,1,0,0,1
+Transformer,Streaming Transformer,wet,2,2,0,0,0,0
+Transformer,Streaming Transformer,wide,2,2,0,0,0,0
+Transformer,Streaming Transformer,you,2,0,1,0,1,2
+Transformer,Streaming Transformer,you (plural),2,2,0,0,0,0
+Transformer,Streaming Transformer,young,2,2,0,0,0,0

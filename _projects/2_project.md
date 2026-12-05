@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Indian Sign Language Translation
-description: Indian Sign Language recognition with Apple Vision keypoints, MLX training and a Hugging Face Transformer demo, building on the original IISc capstone.
+title: Indian Sign Language recognition
+description: Comparing three Indian Sign Language recognition models using a corrected INCLUDE split, early predictions and frame-level evidence.
 img: assets/projects/ISL/ISL-Thumbnail.png
 importance: 3
 category: work
@@ -16,35 +16,7 @@ tech_stack:
 giscus_comments: true
 ---
 
-SignLanguageTranslate explores recognition of Indian Sign Language (ISL), from an IISc capstone using OpenPose and an LSTM to an iPad application that extracts Apple Vision keypoints and trains Transformer classifiers on device with MLX Swift.
-
-The current hosted demo compares rolling and causal Transformers on isolated signs from INCLUDE. It pairs public sample videos with the corresponding saved keypoints, so visitors can inspect predictions and run the uploaded checkpoints without installing the iPad app.
-
-<section id="demo" aria-labelledby="current-demo-title">
-  <h2 id="current-demo-title">Try SignLanguageTranslate</h2>
-  <p>Select a sign and clip in the demo below. The timeline starts with clearly labeled archived predictions; use the per-clip inference button to compute a fresh prediction on Hugging Face.</p>
-  {% include sign_language_demo.liquid %}
-</section>
-
-<section id="model-and-data" aria-labelledby="model-data-title">
-  {% assign aligned_release = site.data.sign_language_dataset.datasets | first %}
-  <h2 id="model-data-title">The model and data behind the demo</h2>
-  <p>The Space is configured for the latest uploaded inference artifacts in my <strong>isl-transformer-mlx</strong> repository: the rolling Transformer at epoch 31 and the causal Transformer at epoch 102. Both use the same saved Apple Vision validation inputs. The Space reports final accuracy and wrong early confirmations separately.</p>
-  <ol class="sign-model-flow" aria-label="Current Transformer demo pipeline">
-    <li><strong>INCLUDE videos</strong>Public sample clips provide the source playback.</li>
-    <li><strong>Apple Vision poses</strong>Saved body and hand keypoints provide the model input.</li>
-    <li><strong>Two Transformers</strong>The Hugging Face server runs the uploaded rolling and causal checkpoints.</li>
-    <li><strong>Inspect predictions</strong>Compare the expected sign, final guess and early confirmations.</li>
-  </ol>
-  <div class="sign-data-links">
-    <a href="https://huggingface.co/datasets/{{ aligned_release.repository | escape }}/tree/{{ aligned_release.revision | escape }}">Browse aligned v2 video dataset</a>
-    <a href="#dataset-analysis">Explore v2 clip counts</a>
-    <a href="https://huggingface.co/datasets/ai4bharat/INCLUDE">Original INCLUDE dataset and attribution</a>
-    <a href="https://huggingface.co/spaces/spsarolkar/SignLanguageTranslate/tree/main">Demo source and evaluation contract</a>
-  </div>
-  <p>The <a href="https://huggingface.co/spsarolkar/isl-transformer-mlx">model repository (private)</a> and <a href="https://huggingface.co/datasets/spsarolkar/AI4Bharat-INCLUDE-keypoints">keypoint dataset (private)</a> require owner access. The public demo loads them on the Hugging Face server; visitors can use it without a token or access to the private repositories.</p>
-  <p>This demo uses saved poses for isolated-sign recognition. It does not process a visitor’s camera or uploaded video. The validation panel was also used for checkpoint selection, so its scores describe that panel rather than an independent test set; signer independence is unverified. The source-video repository’s splits and the saved iPad validation split are labeled separately inside the demo.</p>
-</section>
+{% include isl_research_story.liquid %}
 
 {% include sign_language_dataset.liquid %}
 

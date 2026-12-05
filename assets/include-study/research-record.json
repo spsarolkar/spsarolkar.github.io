@@ -1,0 +1,326 @@
+{
+  "title": "SignLanguageTranslate research record",
+  "dataset_revision": "94e40d1d22ff9df69fe8382812959f0dd8d607e1",
+  "split_manifest_sha256": "990d520f82dae9cee570a0bc17b39bac7ba0e6eaacafbd5aca6fc43a942a81ba",
+  "classes": 262,
+  "split_counts": {
+    "train": 3384,
+    "validation": 486,
+    "test": 387
+  },
+  "models": [
+    {
+      "family": "BiLSTM",
+      "run_id": "bilstm-include-v2-seed20261204",
+      "model_revision": "1da2a8cb8ee738625aa68ef278fec02c6d76c620",
+      "checkpoint_sha256": "4684bd21aee2441688a0dcb4740ddde4e1cd85267879b088b8e1b4ae48458b94",
+      "epochs": 127,
+      "best_epoch": 117,
+      "updates": 6731,
+      "splits": {
+        "train": {
+          "clips": 3384,
+          "classes": 262,
+          "top1_correct": 3351,
+          "top1": 0.9902482269503546,
+          "top5_correct": 3384,
+          "macro_f1": 0.9908297899333607,
+          "macro_recall": 0.9909338388374087,
+          "cross_entropy": 0.10112111270427704,
+          "examples_per_sign_range": [
+            2,
+            18
+          ],
+          "top5": 1.0
+        },
+        "validation": {
+          "clips": 486,
+          "classes": 262,
+          "top1_correct": 412,
+          "top1": 0.8477366255144033,
+          "top5_correct": 481,
+          "macro_f1": 0.8350236277717192,
+          "macro_recall": 0.8492366412213741,
+          "cross_entropy": 0.5030860900878906,
+          "examples_per_sign_range": [
+            1,
+            2
+          ],
+          "top5": 0.9897119341563786
+        },
+        "test": {
+          "clips": 387,
+          "classes": 262,
+          "top1_correct": 330,
+          "top1": 0.8527131782945736,
+          "top5_correct": 374,
+          "macro_f1": 0.8398218829516539,
+          "macro_recall": 0.8645038167938931,
+          "cross_entropy": 0.5866965055465698,
+          "examples_per_sign_range": [
+            1,
+            2
+          ],
+          "top5": 0.9664082687338501
+        }
+      }
+    },
+    {
+      "family": "Transformer",
+      "run_id": "transformer-include-v2-seed20261204",
+      "model_revision": "025f38fc81ffe40bb2b95e920feb6830a5299e59",
+      "checkpoint_sha256": "893c1eb65a6213005a0438b833958357d6a64f6e2e6be2c8b98c6a1e18ff8e46",
+      "epochs": 70,
+      "best_epoch": 60,
+      "updates": 3710,
+      "splits": {
+        "train": {
+          "clips": 3384,
+          "classes": 262,
+          "top1_correct": 3357,
+          "top1": 0.9920212765957447,
+          "top5_correct": 3384,
+          "macro_f1": 0.9926289022218115,
+          "macro_recall": 0.9927240240301533,
+          "cross_entropy": 0.030701734125614166,
+          "examples_per_sign_range": [
+            2,
+            18
+          ],
+          "top5": 1.0
+        },
+        "validation": {
+          "clips": 486,
+          "classes": 262,
+          "top1_correct": 446,
+          "top1": 0.9176954732510288,
+          "top5_correct": 482,
+          "macro_f1": 0.9122319156670301,
+          "macro_recall": 0.9198473282442748,
+          "cross_entropy": 0.294586181640625,
+          "examples_per_sign_range": [
+            1,
+            2
+          ],
+          "top5": 0.9917695473251029
+        },
+        "test": {
+          "clips": 387,
+          "classes": 262,
+          "top1_correct": 356,
+          "top1": 0.9198966408268734,
+          "top5_correct": 381,
+          "macro_f1": 0.9096692111959287,
+          "macro_recall": 0.9236641221374046,
+          "cross_entropy": 0.4009452164173126,
+          "examples_per_sign_range": [
+            1,
+            2
+          ],
+          "top5": 0.9844961240310077
+        }
+      }
+    },
+    {
+      "family": "Streaming Transformer",
+      "run_id": "streaming-transformer-include-v2-seed20261204",
+      "model_revision": "7a4cbe8b949503fbc9ac92b60f7b42e5ef42e853",
+      "checkpoint_sha256": "7a5213bc276cb923c9b5d6d1297f2ad2965f5bf454ec4b2e9fb20e488d9d5020",
+      "epochs": 72,
+      "best_epoch": 62,
+      "updates": 3816,
+      "splits": {
+        "train": {
+          "clips": 3384,
+          "classes": 262,
+          "top1_correct": 3370,
+          "top1": 0.9958628841607565,
+          "top5_correct": 3384,
+          "macro_f1": 0.9961886315153372,
+          "macro_recall": 0.9962671166083831,
+          "cross_entropy": 0.040173497051000595,
+          "examples_per_sign_range": [
+            2,
+            18
+          ],
+          "top5": 1.0
+        },
+        "validation": {
+          "clips": 486,
+          "classes": 262,
+          "top1_correct": 438,
+          "top1": 0.9012345679012346,
+          "top5_correct": 482,
+          "macro_f1": 0.896237731733915,
+          "macro_recall": 0.9045801526717557,
+          "cross_entropy": 0.3395880460739136,
+          "examples_per_sign_range": [
+            1,
+            2
+          ],
+          "top5": 0.9917695473251029
+        },
+        "test": {
+          "clips": 387,
+          "classes": 262,
+          "top1_correct": 346,
+          "top1": 0.8940568475452196,
+          "top5_correct": 382,
+          "macro_f1": 0.8838422391857507,
+          "macro_recall": 0.9007633587786259,
+          "cross_entropy": 0.46997401118278503,
+          "examples_per_sign_range": [
+            1,
+            2
+          ],
+          "top5": 0.9870801033591732
+        }
+      }
+    }
+  ],
+  "paired_test": [
+    {
+      "a": "BiLSTM",
+      "b": "Transformer",
+      "both_correct": 317,
+      "a_only": 13,
+      "b_only": 39,
+      "both_wrong": 18,
+      "different_predictions": 58,
+      "exact_p": 0.00040954145378258033,
+      "holm_adjusted_p": 0.001228624361347741
+    },
+    {
+      "a": "BiLSTM",
+      "b": "Streaming Transformer",
+      "both_correct": 309,
+      "a_only": 21,
+      "b_only": 37,
+      "both_wrong": 20,
+      "different_predictions": 67,
+      "exact_p": 0.04794032407166697,
+      "holm_adjusted_p": 0.09588064814333394
+    },
+    {
+      "a": "Transformer",
+      "b": "Streaming Transformer",
+      "both_correct": 330,
+      "a_only": 26,
+      "b_only": 16,
+      "both_wrong": 15,
+      "different_predictions": 48,
+      "exact_p": 0.16414940178310644,
+      "holm_adjusted_p": 0.16414940178310644
+    }
+  ],
+  "first_streaming_decisions": {
+    "validation_baseline": {
+      "rule": [
+        3,
+        0,
+        0
+      ],
+      "clips": 486,
+      "correct": 257,
+      "wrong": 223,
+      "absent": 6,
+      "coverage": 0.9876543209876543,
+      "correct_given_emission": 0.5354166666666667,
+      "median_decision_seconds": 1.25
+    },
+    "held_out_baseline": {
+      "rule": [
+        3,
+        0,
+        0
+      ],
+      "clips": 387,
+      "correct": 203,
+      "wrong": 179,
+      "absent": 5,
+      "coverage": 0.9870801033591732,
+      "correct_given_emission": 0.5314136125654451,
+      "median_decision_seconds": 1.25
+    },
+    "validation_choice": {
+      "rule": [
+        3,
+        0.8,
+        1.5
+      ],
+      "clips": 486,
+      "correct": 346,
+      "wrong": 35,
+      "absent": 105,
+      "coverage": 0.7839506172839507,
+      "correct_given_emission": 0.9081364829396326,
+      "median_decision_seconds": 1.75
+    },
+    "held_out_choice": {
+      "rule": [
+        3,
+        0.8,
+        1.5
+      ],
+      "clips": 387,
+      "correct": 271,
+      "wrong": 27,
+      "absent": 89,
+      "coverage": 0.7700258397932817,
+      "correct_given_emission": 0.9093959731543624,
+      "median_decision_seconds": 1.75
+    },
+    "rule_fields": [
+      "consecutive_same_labels",
+      "probability_at_decision",
+      "minimum_elapsed_seconds"
+    ],
+    "scope": "Recorded isolated-sign clips. Conditional correctness excludes withheld predictions; correct/wrong/absent counts use every clip. Previously investigated test set is descriptive, not untouched confirmation. Weights and shipped policy unchanged."
+  },
+  "landmark_case": {
+    "reference": "King",
+    "group": "right hand",
+    "landmark": "thumb base",
+    "offline_interval_seconds": [
+      0.68,
+      1.08
+    ],
+    "offline_reference_probability_drop_pp": 78.45,
+    "offline_result": "Hat",
+    "stream_interval_seconds": [
+      0.6,
+      0.84
+    ],
+    "stream_reference_probability_drop_pp": 16.76,
+    "stream_result": "King"
+  },
+  "validation_experiments": {
+    "augmentation": {
+      "split": "validation",
+      "n": 486,
+      "original_correct": 446,
+      "four_extra_epochs_control_correct": 453,
+      "four_extra_epochs_augmented_correct": 451,
+      "augmented_unique_correct_vs_control": 1,
+      "control_unique_correct_vs_augmented": 3,
+      "decision": "decline promotion"
+    },
+    "equal_probability_ensemble": {
+      "split": "validation",
+      "n": 486,
+      "correct": 461,
+      "offline_reference_correct": 446,
+      "unique_correct_vs_offline": 19,
+      "unique_misses_vs_offline": 4,
+      "macro_f1": 0.944,
+      "offline_macro_f1": 0.912
+    }
+  },
+  "limits": [
+    "One or two held-out test clips per reference sign",
+    "No signer-independent result",
+    "Recorded isolated signs",
+    "The timing policy and augmentation tests are research candidates",
+    "No physical device latency measurement"
+  ]
+}
