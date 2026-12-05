@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "study_date": "2026-12-05",
+  "title": "What motion changed the models\u2019 answers?",
+  "dataset": "Corrected INCLUDE isolated sign recognition",
+  "data_revision": "94e40d1d22ff9df69fe8382812959f0dd8d607e1",
+  "stored_timestep_ms": 40,
+  "all_clips": 4257,
+  "all_frames": 273515,
+  "evaluation": "Frozen-model interventions and augmentation comparisons use all 486 validation clips. The new trials never opened the test tensors. Descriptive split summaries cover all 4,257 clips.",
+  "validation_scope": "Closed-set isolated recorded signs. Signer identities unavailable. The original validation split also selected the incumbent checkpoints. Diagnostic changes may produce unusual or anatomically inconsistent inputs.",
+  "splits": {
+    "train": {
+      "clips": 3384,
+      "labels": 262,
+      "frames": 217246,
+      "class_support_histogram": {
+        "2": 2,
+        "6": 32,
+        "11": 90,
+        "12": 13,
+        "13": 3,
+        "15": 2,
+        "16": 69,
+        "17": 49,
+        "18": 2
+      },
+      "categories": 15,
+      "extractor_revision_known": 0,
+      "frame_interval_range_ms": [
+        39.99999999999915,
+        40.000000000000036
+      ],
+      "total_frames_nose_fallback": 0,
+      "total_frames_without_center": 0,
+      "frames_per_clip": {
+        "n": 3384,
+        "p10": 48.0,
+        "median": 62.0,
+        "p90": 83.0
+      },
+      "duration_seconds_per_clip": {
+        "n": 3384,
+        "p10": 1.88,
+        "median": 2.44,
+        "p90": 3.28
+      },
+      "frame_interval_ms_per_clip": {
+        "n": 3384,
+        "p10": 40.000000000000036,
+        "median": 40.000000000000036,
+        "p90": 40.000000000000036
+      },
+      "shoulder_width_per_clip": {
+        "n": 3384,
+        "p10": 0.11879068687558174,
+        "median": 0.13050740212202072,
+        "p90": 0.14822821766138078
+      },
+      "both_wrists_observed_per_clip": {
+        "n": 3384,
+        "p10": 0.7037037037037037,
+        "median": 0.8688524590163934,
+        "p90": 0.9458578143360753
+      },
+      "left_wrist_speed_per_clip": {
+        "n": 3379,
+        "p10": 0.04374863906416801,
+        "median": 0.21255684074044148,
+        "p90": 0.3971167765220926
+      },
+      "right_wrist_speed_per_clip": {
+        "n": 3384,
+        "p10": 0.224955150488313,
+        "median": 0.32621693628410986,
+        "p90": 0.45412831818711397
+      },
+      "left_fingertip_relative_speed_per_clip": {
+        "n": 3378,
+        "p10": 0.04363862260996766,
+        "median": 0.15973498148887688,
+        "p90": 0.3175642196746407
+      },
+      "right_fingertip_relative_speed_per_clip": {
+        "n": 3384,
+        "p10": 0.17171845018605095,
+        "median": 0.2568132188788128,
+        "p90": 0.3868163682172306
+      },
+      "body_observed_fraction": 0.8493724983556787,
+      "left_hand_observed_fraction": 0.9130005352720616,
+      "right_hand_observed_fraction": 0.8806564688790368
+    },
+    "validation": {
+      "clips": 486,
+      "labels": 262,
+      "frames": 31330,
+      "class_support_histogram": {
+        "1": 38,
+        "2": 224
+      },
+      "categories": 15,
+      "extractor_revision_known": 0,
+      "frame_interval_range_ms": [
+        39.99999999999915,
+        40.000000000000036
+      ],
+      "total_frames_nose_fallback": 0,
+      "total_frames_without_center": 0,
+      "frames_per_clip": {
+        "n": 486,
+        "p10": 48.0,
+        "median": 62.0,
+        "p90": 84.0
+      },
+      "duration_seconds_per_clip": {
+        "n": 486,
+        "p10": 1.88,
+        "median": 2.44,
+        "p90": 3.32
+      },
+      "frame_interval_ms_per_clip": {
+        "n": 486,
+        "p10": 40.000000000000036,
+        "median": 40.000000000000036,
+        "p90": 40.000000000000036
+      },
+      "shoulder_width_per_clip": {
+        "n": 486,
+        "p10": 0.1192588284611702,
+        "median": 0.12994246929883957,
+        "p90": 0.14851845055818558
+      },
+      "both_wrists_observed_per_clip": {
+        "n": 486,
+        "p10": 0.7067816091954022,
+        "median": 0.8732394366197183,
+        "p90": 0.9468984962406015
+      },
+      "left_wrist_speed_per_clip": {
+        "n": 486,
+        "p10": 0.04349999650395295,
+        "median": 0.2100115285853416,
+        "p90": 0.39255445589318805
+      },
+      "right_wrist_speed_per_clip": {
+        "n": 486,
+        "p10": 0.2264157636237396,
+        "median": 0.32852859684161967,
+        "p90": 0.46772861212117156
+      },
+      "left_fingertip_relative_speed_per_clip": {
+        "n": 486,
+        "p10": 0.04428706510640666,
+        "median": 0.1572883213259534,
+        "p90": 0.3093662563170844
+      },
+      "right_fingertip_relative_speed_per_clip": {
+        "n": 486,
+        "p10": 0.16356818608214796,
+        "median": 0.25432415014655185,
+        "p90": 0.3913749536687404
+      },
+      "body_observed_fraction": 0.8527290137248643,
+      "left_hand_observed_fraction": 0.9218260301247853,
+      "right_hand_observed_fraction": 0.8868572644506254
+    },
+    "test": {
+      "clips": 387,
+      "labels": 262,
+      "frames": 24939,
+      "class_support_histogram": {
+        "1": 137,
+        "2": 125
+      },
+      "categories": 15,
+      "extractor_revision_known": 0,
+      "frame_interval_range_ms": [
+        39.99999999999915,
+        40.000000000000036
+      ],
+      "total_frames_nose_fallback": 0,
+      "total_frames_without_center": 0,
+      "frames_per_clip": {
+        "n": 387,
+        "p10": 48.0,
+        "median": 61.0,
+        "p90": 82.40000000000003
+      },
+      "duration_seconds_per_clip": {
+        "n": 387,
+        "p10": 1.88,
+        "median": 2.4,
+        "p90": 3.2560000000000016
+      },
+      "frame_interval_ms_per_clip": {
+        "n": 387,
+        "p10": 40.000000000000036,
+        "median": 40.000000000000036,
+        "p90": 40.000000000000036
+      },
+      "shoulder_width_per_clip": {
+        "n": 387,
+        "p10": 0.1185394674539566,
+        "median": 0.13005344569683075,
+        "p90": 0.14936462938785555
+      },
+      "both_wrists_observed_per_clip": {
+        "n": 387,
+        "p10": 0.7165671641791045,
+        "median": 0.8709677419354839,
+        "p90": 0.942360248447205
+      },
+      "left_wrist_speed_per_clip": {
+        "n": 387,
+        "p10": 0.044697425063783706,
+        "median": 0.21099651590393825,
+        "p90": 0.3890862427647551
+      },
+      "right_wrist_speed_per_clip": {
+        "n": 387,
+        "p10": 0.2295371431787635,
+        "median": 0.3242186763065334,
+        "p90": 0.4555006028345801
+      },
+      "left_fingertip_relative_speed_per_clip": {
+        "n": 387,
+        "p10": 0.04345929390770575,
+        "median": 0.15335079654019634,
+        "p90": 0.3242373553585511
+      },
+      "right_fingertip_relative_speed_per_clip": {
+        "n": 387,
+        "p10": 0.17934159407667696,
+        "median": 0.2579011960829217,
+        "p90": 0.38442623842628704
+      },
+      "body_observed_fraction": 0.8486863502501659,
+      "left_hand_observed_fraction": 0.9168084411678782,
+      "right_hand_observed_fraction": 0.8833496588819577
+    }
+  },
+  "movement_validation": {
+    "clips": 486,
+    "models": [
+      "BiLSTM",
+      "Transformer",
+      "Streaming Transformer"
+    ],
+    "conditions": {
+      "unchanged": {
+        "BiLSTM": {
+          "correct": 412,
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0,
+          "changed_prediction": 0
+        },
+        "Transformer": {
+          "correct": 446,
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0,
+          "changed_prediction": 0
+        },
+        "Streaming Transformer": {
+          "correct": 438,
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0,
+          "changed_prediction": 0
+        }
+      },
+      "both_wrist_path": {
+        "BiLSTM": {
+          "correct": 8,
+          "correct_to_wrong": 406,
+          "wrong_to_correct": 2,
+          "changed_prediction": 477
+        },
+        "Transformer": {
+          "correct": 10,
+          "correct_to_wrong": 436,
+          "wrong_to_correct": 0,
+          "changed_prediction": 475
+        },
+        "Streaming Transformer": {
+          "correct": 19,
+          "correct_to_wrong": 421,
+          "wrong_to_correct": 2,
+          "changed_prediction": 468
+        }
+      },
+      "both_hand_shape": {
+        "BiLSTM": {
+          "correct": 95,
+          "correct_to_wrong": 324,
+          "wrong_to_correct": 7,
+          "changed_prediction": 387
+        },
+        "Transformer": {
+          "correct": 105,
+          "correct_to_wrong": 345,
+          "wrong_to_correct": 4,
+          "changed_prediction": 382
+        },
+        "Streaming Transformer": {
+          "correct": 110,
+          "correct_to_wrong": 331,
+          "wrong_to_correct": 3,
+          "changed_prediction": 370
+        }
+      },
+      "left_wrist_path": {
+        "BiLSTM": {
+          "correct": 189,
+          "correct_to_wrong": 226,
+          "wrong_to_correct": 3,
+          "changed_prediction": 262
+        },
+        "Transformer": {
+          "correct": 241,
+          "correct_to_wrong": 206,
+          "wrong_to_correct": 1,
+          "changed_prediction": 229
+        },
+        "Streaming Transformer": {
+          "correct": 264,
+          "correct_to_wrong": 176,
+          "wrong_to_correct": 2,
+          "changed_prediction": 197
+        }
+      },
+      "right_wrist_path": {
+        "BiLSTM": {
+          "correct": 22,
+          "correct_to_wrong": 394,
+          "wrong_to_correct": 4,
+          "changed_prediction": 463
+        },
+        "Transformer": {
+          "correct": 29,
+          "correct_to_wrong": 417,
+          "wrong_to_correct": 0,
+          "changed_prediction": 455
+        },
+        "Streaming Transformer": {
+          "correct": 37,
+          "correct_to_wrong": 403,
+          "wrong_to_correct": 2,
+          "changed_prediction": 446
+        }
+      },
+      "left_hand_shape": {
+        "BiLSTM": {
+          "correct": 341,
+          "correct_to_wrong": 73,
+          "wrong_to_correct": 2,
+          "changed_prediction": 95
+        },
+        "Transformer": {
+          "correct": 403,
+          "correct_to_wrong": 47,
+          "wrong_to_correct": 4,
+          "changed_prediction": 60
+        },
+        "Streaming Transformer": {
+          "correct": 376,
+          "correct_to_wrong": 62,
+          "wrong_to_correct": 0,
+          "changed_prediction": 67
+        }
+      },
+      "right_hand_shape": {
+        "BiLSTM": {
+          "correct": 125,
+          "correct_to_wrong": 296,
+          "wrong_to_correct": 9,
+          "changed_prediction": 357
+        },
+        "Transformer": {
+          "correct": 135,
+          "correct_to_wrong": 315,
+          "wrong_to_correct": 4,
+          "changed_prediction": 351
+        },
+        "Streaming Transformer": {
+          "correct": 133,
+          "correct_to_wrong": 308,
+          "wrong_to_correct": 3,
+          "changed_prediction": 344
+        }
+      }
+    },
+    "geometry_controls_correct": {
+      "unchanged": {
+        "BiLSTM": 412,
+        "Transformer": 446,
+        "Streaming Transformer": 438
+      },
+      "center_hand": {
+        "BiLSTM": 28,
+        "Transformer": 48,
+        "Streaming Transformer": 72
+      },
+      "center_hand_and_body_wrist": {
+        "BiLSTM": 22,
+        "Transformer": 40,
+        "Streaming Transformer": 64
+      },
+      "center_body_wrist_only": {
+        "BiLSTM": 384,
+        "Transformer": 420,
+        "Streaming Transformer": 412
+      },
+      "reverse_wrist_path_and_body_wrist": {
+        "BiLSTM": 113,
+        "Transformer": 139,
+        "Streaming Transformer": 169
+      }
+    },
+    "method": "Pin each tracked hand to its first observed wrist in the neck-centred coordinate system, allowing its internal layout to change; or retain the wrist path and freeze each joint\u2019s offset from its wrist on its first joint observation. Both preserve tracking confidence, missing slots, frame order and the unchanged body channel. Hand layout includes orientation as well as finger configuration. Additional whole-clip controls either fix wrists at their average location, keep redundant body-wrist offsets aligned, or reverse observed wrist positions. None is a live input policy."
+  },
+  "same_sign_validation_matches": {
+    "BiLSTM": {
+      "matched_labels": 57,
+      "duration_seconds_error_minus_correct": {
+        "n": 57,
+        "p10": -0.712,
+        "median": -0.11999999999999966,
+        "p90": 0.7119999999999995
+      },
+      "left_hand_coverage_error_minus_correct": {
+        "n": 57,
+        "p10": -0.06252297941945112,
+        "median": 0.0,
+        "p90": 0.07370832390927391
+      },
+      "right_hand_coverage_error_minus_correct": {
+        "n": 57,
+        "p10": -0.09099742064990986,
+        "median": 0.01212454212454217,
+        "p90": 0.11234732069344955
+      },
+      "left_wrist_speed_error_minus_correct": {
+        "n": 57,
+        "p10": -0.09031726203987912,
+        "median": 0.005932549819673023,
+        "p90": 0.08458643617666912
+      },
+      "right_wrist_speed_error_minus_correct": {
+        "n": 57,
+        "p10": -0.14447987832779052,
+        "median": 0.014317002558519865,
+        "p90": 0.11582330774542586
+      },
+      "left_fingertip_relative_speed_error_minus_correct": {
+        "n": 57,
+        "p10": -0.1040641575566804,
+        "median": 0.0013310358503434497,
+        "p90": 0.07411472069643177
+      },
+      "right_fingertip_relative_speed_error_minus_correct": {
+        "n": 57,
+        "p10": -0.10927819713443712,
+        "median": -0.001406395118092596,
+        "p90": 0.14022307178134558
+      }
+    },
+    "Transformer": {
+      "matched_labels": 32,
+      "duration_seconds_error_minus_correct": {
+        "n": 32,
+        "p10": -0.8760000000000001,
+        "median": -0.3800000000000001,
+        "p90": 0.26800000000000007
+      },
+      "left_hand_coverage_error_minus_correct": {
+        "n": 32,
+        "p10": -0.09372053169093722,
+        "median": 0.0,
+        "p90": 0.07236951923626603
+      },
+      "right_hand_coverage_error_minus_correct": {
+        "n": 32,
+        "p10": -0.09260365300788886,
+        "median": 0.001039763414225403,
+        "p90": 0.10566765350047089
+      },
+      "left_wrist_speed_error_minus_correct": {
+        "n": 32,
+        "p10": -0.09044960037790456,
+        "median": -0.0025169947131628533,
+        "p90": 0.08794626811224715
+      },
+      "right_wrist_speed_error_minus_correct": {
+        "n": 32,
+        "p10": -0.12046911889421592,
+        "median": 0.031725258838215614,
+        "p90": 0.1683720780591769
+      },
+      "left_fingertip_relative_speed_error_minus_correct": {
+        "n": 32,
+        "p10": -0.1111999600960062,
+        "median": 0.004121819782867062,
+        "p90": 0.07361953364956038
+      },
+      "right_fingertip_relative_speed_error_minus_correct": {
+        "n": 32,
+        "p10": -0.13626674693157556,
+        "median": 0.008802780807555796,
+        "p90": 0.14414466891630967
+      }
+    },
+    "Streaming Transformer": {
+      "matched_labels": 38,
+      "duration_seconds_error_minus_correct": {
+        "n": 38,
+        "p10": -0.8760000000000002,
+        "median": -0.3599999999999999,
+        "p90": 0.8640000000000002
+      },
+      "left_hand_coverage_error_minus_correct": {
+        "n": 38,
+        "p10": -0.11728576644239294,
+        "median": 0.0,
+        "p90": 0.05951601058584585
+      },
+      "right_hand_coverage_error_minus_correct": {
+        "n": 38,
+        "p10": -0.1172331367586128,
+        "median": 0.001039763414225403,
+        "p90": 0.08203018707482997
+      },
+      "left_wrist_speed_error_minus_correct": {
+        "n": 38,
+        "p10": -0.1370079657004289,
+        "median": -0.004445627981294494,
+        "p90": 0.10184744244037908
+      },
+      "right_wrist_speed_error_minus_correct": {
+        "n": 38,
+        "p10": -0.15264097436223534,
+        "median": 0.031725258838215614,
+        "p90": 0.10666430409130245
+      },
+      "left_fingertip_relative_speed_error_minus_correct": {
+        "n": 38,
+        "p10": -0.10718383435863127,
+        "median": -0.008142906241057634,
+        "p90": 0.04094396967662697
+      },
+      "right_fingertip_relative_speed_error_minus_correct": {
+        "n": 38,
+        "p10": -0.14277888882339815,
+        "median": -0.004196771578988234,
+        "p90": 0.1181436828969453
+      }
+    }
+  },
+  "augmentation": {
+    "start": "Identical frozen offline Transformer",
+    "epochs": 4,
+    "updates_per_arm": 212,
+    "seed": 20261205,
+    "validation": {
+      "frozen": {
+        "clean": {
+          "correct": 446,
+          "n": 486,
+          "loss": 0.294586181640625,
+          "top5_correct": 482
+        },
+        "scale_90": {
+          "correct": 435,
+          "n": 486,
+          "loss": 0.3306198716163635,
+          "top5_correct": 482
+        },
+        "scale_110": {
+          "correct": 447,
+          "n": 486,
+          "loss": 0.3089364171028137,
+          "top5_correct": 483
+        },
+        "earlier_motion": {
+          "correct": 434,
+          "n": 486,
+          "loss": 0.39144453406333923,
+          "top5_correct": 479
+        },
+        "later_motion": {
+          "correct": 443,
+          "n": 486,
+          "loss": 0.3173142075538635,
+          "top5_correct": 483
+        }
+      },
+      "matched_control": {
+        "clean": {
+          "correct": 453,
+          "n": 486,
+          "loss": 0.24084052443504333,
+          "top5_correct": 483
+        },
+        "scale_90": {
+          "correct": 450,
+          "n": 486,
+          "loss": 0.27037063241004944,
+          "top5_correct": 482
+        },
+        "scale_110": {
+          "correct": 451,
+          "n": 486,
+          "loss": 0.2527383267879486,
+          "top5_correct": 483
+        },
+        "earlier_motion": {
+          "correct": 446,
+          "n": 486,
+          "loss": 0.32245951890945435,
+          "top5_correct": 480
+        },
+        "later_motion": {
+          "correct": 452,
+          "n": 486,
+          "loss": 0.25498855113983154,
+          "top5_correct": 484
+        }
+      },
+      "mild_augmentation": {
+        "clean": {
+          "correct": 451,
+          "n": 486,
+          "loss": 0.24202202260494232,
+          "top5_correct": 483
+        },
+        "scale_90": {
+          "correct": 449,
+          "n": 486,
+          "loss": 0.26967114210128784,
+          "top5_correct": 482
+        },
+        "scale_110": {
+          "correct": 454,
+          "n": 486,
+          "loss": 0.25440895557403564,
+          "top5_correct": 483
+        },
+        "earlier_motion": {
+          "correct": 447,
+          "n": 486,
+          "loss": 0.32504522800445557,
+          "top5_correct": 480
+        },
+        "later_motion": {
+          "correct": 454,
+          "n": 486,
+          "loss": 0.24887153506278992,
+          "top5_correct": 485
+        }
+      }
+    },
+    "paired_clean": {
+      "frozen": {
+        "augmentation_only": 10,
+        "comparator_only": 5
+      },
+      "matched_control": {
+        "augmentation_only": 1,
+        "comparator_only": 3
+      }
+    },
+    "candidate_selected": false,
+    "history": [
+      {
+        "arm": "matched_control",
+        "epoch": 1,
+        "updates": 53,
+        "training_loss": 0.07251861318945885,
+        "validation_loss": 0.25868314504623413,
+        "correct": 451
+      },
+      {
+        "arm": "matched_control",
+        "epoch": 2,
+        "updates": 53,
+        "training_loss": 0.061776941479238776,
+        "validation_loss": 0.25290000438690186,
+        "correct": 455
+      },
+      {
+        "arm": "matched_control",
+        "epoch": 3,
+        "updates": 53,
+        "training_loss": 0.054141966612837836,
+        "validation_loss": 0.24576446413993835,
+        "correct": 453
+      },
+      {
+        "arm": "matched_control",
+        "epoch": 4,
+        "updates": 53,
+        "training_loss": 0.049988821862225835,
+        "validation_loss": 0.24084052443504333,
+        "correct": 453
+      },
+      {
+        "arm": "mild_augmentation",
+        "epoch": 1,
+        "updates": 53,
+        "training_loss": 0.09976570380424495,
+        "validation_loss": 0.2631877660751343,
+        "correct": 452
+      },
+      {
+        "arm": "mild_augmentation",
+        "epoch": 2,
+        "updates": 53,
+        "training_loss": 0.08599440119367965,
+        "validation_loss": 0.25535374879837036,
+        "correct": 453
+      },
+      {
+        "arm": "mild_augmentation",
+        "epoch": 3,
+        "updates": 53,
+        "training_loss": 0.07555073405446454,
+        "validation_loss": 0.24605877697467804,
+        "correct": 454
+      },
+      {
+        "arm": "mild_augmentation",
+        "epoch": 4,
+        "updates": 53,
+        "training_loss": 0.07437594131022762,
+        "validation_loss": 0.24202202260494232,
+        "correct": 451
+      }
+    ],
+    "decision": "Retain the current release checkpoint. Mild timing and scale changes failed to improve on ordinary matched fine-tuning of this checkpoint."
+  },
+  "next_experiment": "Keep wrist trajectories and changes in the hand layout intact. Evaluate natural changes of signing pace and framing on new signers. Try an explicit wrist-path plus hand-relative representation as a separate train-only ablation with matched seeds and training budgets.",
+  "sources": [
+    {
+      "label": "The INCLUDE dataset",
+      "url": "https://github.com/AI4Bharat/sign-language.ai4bharat.org/blob/master/docs/INCLUDE.md"
+    },
+    {
+      "label": "Word-level Deep Sign Language Recognition from Video, WACV 2020",
+      "url": "https://openaccess.thecvf.com/content_WACV_2020/papers/Li_Word-level_Deep_Sign_Language_Recognition_from_Video_A_New_Large-scale_WACV_2020_paper.pdf"
+    },
+    {
+      "label": "ChaLearn signer-independent isolated sign language recognition challenge",
+      "url": "https://openaccess.thecvf.com/content/CVPR2021W/ChaLearn/papers/Sincan_ChaLearn_LAP_Large_Scale_Signer_Independent_Isolated_Sign_Language_Recognition_CVPRW_2021_paper.pdf"
+    }
+  ]
+}

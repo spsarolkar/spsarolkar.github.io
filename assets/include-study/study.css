@@ -18,3 +18,5 @@
 .isl-study .isl-case-note{margin:1.1rem 0;padding:.8rem 0;border-block:1px solid var(--research-line)}.isl-study summary{cursor:pointer;font-weight:650}.isl-study ul,.isl-study ol{padding-left:1.4rem}
 .isl-study .isl-log li,.isl-study .isl-case-note li{padding-left:.2rem;margin:.55rem 0}.isl-study .isl-sources{margin:1rem 0;font-size:.95rem}
 @media(max-width:520px){.isl-study{margin-top:.8rem}.isl-study .isl-results{font-size:.83rem}.isl-study .isl-results th,.isl-study .isl-results td{padding:.55rem .25rem}.isl-study .isl-results small{display:block}.isl-study .isl-contents{gap:.4rem 1rem}}
+
+.isl-study .isl-research-figure{margin:1.75rem 0 2.25rem}.isl-study .isl-research-figure img{display:block;width:100%;height:auto;border:1px solid #cbd9d7;border-radius:.4rem}.isl-study .isl-research-figure figcaption{font-size:.9rem;line-height:1.5;color:#364f53;margin:.6rem 0 0}

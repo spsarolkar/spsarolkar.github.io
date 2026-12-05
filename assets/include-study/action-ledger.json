@@ -1,0 +1,38 @@
+[
+  {
+    "step": 1,
+    "question": "What is represented?",
+    "action": "Verify manifest SHA and each private shard, then count and inspect all splits.",
+    "evidence": "4,257 clips, 273,515 frames, 262 labels. Time step is 40 ms. Every test label has only one or two examples."
+  },
+  {
+    "step": 2,
+    "question": "Do the controls reproduce native inference?",
+    "action": "Replay every validation clip through the three unmodified checkpoints.",
+    "evidence": "1,458 of 1,458 argmax predictions matched the independently stored replay."
+  },
+  {
+    "step": 3,
+    "question": "Are wrist paths and changing hand layouts used?",
+    "action": "Preserve measurements and confidence, selectively pin or reorder wrist motion and freeze hand-relative geometry. Repeat with hand-to-body wrist alignment.",
+    "evidence": "Offline validation score was 446 unchanged, 105 with hand layouts held, 139 with wrist paths reversed and associated body wrists aligned."
+  },
+  {
+    "step": 4,
+    "question": "Can tracking failure explain mistakes?",
+    "action": "Compare descriptors within labels with both a correct and a missed validation example.",
+    "evidence": "In 32 such offline labels, median error clip was 0.38 s shorter, right-hand coverage was only 0.10 percentage points higher."
+  },
+  {
+    "step": 5,
+    "question": "Does augmentation outperform the same amount of extra training?",
+    "action": "Write acceptance protocol, train two short serial matched arms and compare clean and four fixed stress conditions on validation.",
+    "evidence": "Starting 446, ordinary fine-tune 453, mild scaling/timing fine-tune 451 of 486. Selection criterion failed; current checkpoint retained."
+  },
+  {
+    "step": 6,
+    "question": "What new evidence could improve the model?",
+    "action": "Specify a wrist-trajectory/hand-relative feature control and an independent capture plan with fresh signers.",
+    "evidence": "Proposed follow-up. No new-signer or live-device performance measured."
+  }
+]
